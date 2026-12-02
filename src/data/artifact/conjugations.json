@@ -1,0 +1,228 @@
+{
+ "pronouns": [
+  "ich",
+  "du",
+  "er / sie / es",
+  "wir",
+  "ihr",
+  "sie / Sie"
+ ],
+ "verbs": {
+  "sein": [
+   "bin",
+   "bist",
+   "ist",
+   "sind",
+   "seid",
+   "sind",
+   "adalah"
+  ],
+  "haben": [
+   "habe",
+   "hast",
+   "hat",
+   "haben",
+   "habt",
+   "haben",
+   "punya"
+  ],
+  "werden": [
+   "werde",
+   "wirst",
+   "wird",
+   "werden",
+   "werdet",
+   "werden",
+   "menjadi"
+  ],
+  "können": [
+   "kann",
+   "kannst",
+   "kann",
+   "können",
+   "könnt",
+   "können",
+   "bisa"
+  ],
+  "müssen": [
+   "muss",
+   "musst",
+   "muss",
+   "müssen",
+   "müsst",
+   "müssen",
+   "harus"
+  ],
+  "wollen": [
+   "will",
+   "willst",
+   "will",
+   "wollen",
+   "wollt",
+   "wollen",
+   "mau"
+  ],
+  "wohnen": [
+   "wohne",
+   "wohnst",
+   "wohnt",
+   "wohnen",
+   "wohnt",
+   "wohnen",
+   "tinggal"
+  ],
+  "lernen": [
+   "lerne",
+   "lernst",
+   "lernt",
+   "lernen",
+   "lernt",
+   "lernen",
+   "belajar"
+  ],
+  "arbeiten": [
+   "arbeite",
+   "arbeitest",
+   "arbeitet",
+   "arbeiten",
+   "arbeitet",
+   "arbeiten",
+   "bekerja"
+  ],
+  "sprechen": [
+   "spreche",
+   "sprichst",
+   "spricht",
+   "sprechen",
+   "sprecht",
+   "sprechen",
+   "berbicara"
+  ],
+  "fahren": [
+   "fahre",
+   "fährst",
+   "fährt",
+   "fahren",
+   "fahrt",
+   "fahren",
+   "berkendara"
+  ],
+  "lesen": [
+   "lese",
+   "liest",
+   "liest",
+   "lesen",
+   "lest",
+   "lesen",
+   "membaca"
+  ],
+  "essen": [
+   "esse",
+   "isst",
+   "isst",
+   "essen",
+   "esst",
+   "essen",
+   "makan"
+  ],
+  "sehen": [
+   "sehe",
+   "siehst",
+   "sieht",
+   "sehen",
+   "seht",
+   "sehen",
+   "melihat"
+  ],
+  "nehmen": [
+   "nehme",
+   "nimmst",
+   "nimmt",
+   "nehmen",
+   "nehmt",
+   "nehmen",
+   "mengambil"
+  ],
+  "geben": [
+   "gebe",
+   "gibst",
+   "gibt",
+   "geben",
+   "gebt",
+   "geben",
+   "memberi"
+  ],
+  "wissen": [
+   "weiß",
+   "weißt",
+   "weiß",
+   "wissen",
+   "wisst",
+   "wissen",
+   "tahu"
+  ],
+  "heißen": [
+   "heiße",
+   "heißt",
+   "heißt",
+   "heißen",
+   "heißt",
+   "heißen",
+   "bernama"
+  ],
+  "trinken": [
+   "trinke",
+   "trinkst",
+   "trinkt",
+   "trinken",
+   "trinkt",
+   "trinken",
+   "minum"
+  ],
+  "machen": [
+   "mache",
+   "machst",
+   "macht",
+   "machen",
+   "macht",
+   "machen",
+   "membuat"
+  ],
+  "gehen": [
+   "gehe",
+   "gehst",
+   "geht",
+   "gehen",
+   "geht",
+   "gehen",
+   "pergi"
+  ],
+  "kommen": [
+   "komme",
+   "kommst",
+   "kommt",
+   "kommen",
+   "kommt",
+   "kommen",
+   "datang"
+  ],
+  "schlafen": [
+   "schlafe",
+   "schläfst",
+   "schläft",
+   "schlafen",
+   "schlaft",
+   "schlafen",
+   "tidur"
+  ],
+  "finden": [
+   "finde",
+   "findest",
+   "findet",
+   "finden",
+   "findet",
+   "finden",
+   "menemukan"
+  ]
+ }
+}

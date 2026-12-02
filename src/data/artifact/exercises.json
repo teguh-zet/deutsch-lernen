@@ -1,0 +1,692 @@
+{
+ "F1": {
+  "t": "Latihan F1 · Baca keras-keras",
+  "type": "self",
+  "note": "Ucapkan dulu, putar suaranya, lalu buka cara bacanya dan nilai dirimu sendiri.",
+  "items": [
+   [
+    "Wein",
+    "vain"
+   ],
+   [
+    "Spiel",
+    "syp-iil"
+   ],
+   [
+    "zwei",
+    "tsvai"
+   ],
+   [
+    "Frühstück",
+    "frü-sy-tük (ü = bibir \"u\", ucap \"i\")"
+   ],
+   [
+    "Deutschland",
+    "doich-lant"
+   ],
+   [
+    "heute",
+    "hoi-te"
+   ],
+   [
+    "Straße",
+    "syt-raa-se"
+   ],
+   [
+    "vier",
+    "fia"
+   ],
+   [
+    "Ich spreche ein bisschen Deutsch.",
+    "Saya berbicara sedikit bahasa Jerman. Rekam suaramu dan bandingkan."
+   ]
+  ]
+ },
+ "A1-1": {
+  "t": "Latihan A1-1 · sein atau haben",
+  "type": "fill",
+  "items": [
+   [
+    "Ich ___ Programmierer.",
+    "bin"
+   ],
+   [
+    "Du ___ sehr nett.",
+    "bist"
+   ],
+   [
+    "Er ___ ein Auto.",
+    "hat"
+   ],
+   [
+    "Wir ___ Hunger.",
+    "haben"
+   ],
+   [
+    "Ihr ___ Studenten.",
+    "seid"
+   ],
+   [
+    "Sie (mereka) ___ zwei Kinder.",
+    "haben"
+   ],
+   [
+    "___ du heute Zeit?",
+    "Hast"
+   ],
+   [
+    "Das ___ mein Laptop.",
+    "ist"
+   ]
+  ]
+ },
+ "A1-2": {
+  "t": "Latihan A1-2 · Konjugasi",
+  "type": "fill",
+  "items": [
+   [
+    "Ich (lernen) ___ Deutsch.",
+    "lerne"
+   ],
+   [
+    "Du (wohnen) ___ in Bandung.",
+    "wohnst"
+   ],
+   [
+    "Sie (dia pr; arbeiten) ___ bei einer Bank.",
+    "arbeitet"
+   ],
+   [
+    "Wir (spielen) ___ Fußball.",
+    "spielen"
+   ],
+   [
+    "Du (sprechen) ___ gut Deutsch.",
+    "sprichst"
+   ],
+   [
+    "Er (fahren) ___ nach Jakarta.",
+    "fährt"
+   ],
+   [
+    "Ihr (trinken) ___ Kaffee.",
+    "trinkt"
+   ],
+   [
+    "Du (lesen) ___ ein Buch.",
+    "liest"
+   ]
+  ]
+ },
+ "A1-3": {
+  "t": "Latihan A1-3 · der, die, atau das",
+  "type": "choice",
+  "opts": [
+   "der",
+   "die",
+   "das"
+  ],
+  "items": [
+   [
+    "Zeitung",
+    "die"
+   ],
+   [
+    "Mädchen",
+    "das"
+   ],
+   [
+    "Lehrer",
+    "der"
+   ],
+   [
+    "Freiheit",
+    "die"
+   ],
+   [
+    "Montag",
+    "der"
+   ],
+   [
+    "Information",
+    "die"
+   ],
+   [
+    "Studium",
+    "das"
+   ],
+   [
+    "Computer",
+    "der"
+   ],
+   [
+    "Brötchen",
+    "das"
+   ],
+   [
+    "Lampe",
+    "die"
+   ]
+  ]
+ },
+ "A1-4": {
+  "t": "Latihan A1-4 · Susun kalimat",
+  "type": "fill",
+  "items": [
+   [
+    "Deutsch / lerne / ich / jeden Tag",
+    "Ich lerne jeden Tag Deutsch|Jeden Tag lerne ich Deutsch|Ich lerne Deutsch jeden Tag"
+   ],
+   [
+    "du / woher / kommst / ?",
+    "Woher kommst du?"
+   ],
+   [
+    "arbeitet / er / in Jakarta / ? (pertanyaan ya/tidak)",
+    "Arbeitet er in Jakarta?"
+   ],
+   [
+    "heute / ich / Kaffee / trinke (mulai dengan Heute)",
+    "Heute trinke ich Kaffee."
+   ],
+   [
+    "heißen / wie / Sie / ?",
+    "Wie heißen Sie?"
+   ]
+  ]
+ },
+ "A1-5": {
+  "t": "Latihan A1-5 · nicht atau kein/keine",
+  "type": "choice",
+  "opts": [
+   "nicht",
+   "kein",
+   "keine"
+  ],
+  "items": [
+   [
+    "Ich habe ___ Auto.",
+    "kein"
+   ],
+   [
+    "Das ist ___ mein Handy.",
+    "nicht"
+   ],
+   [
+    "Er trinkt ___ Milch.",
+    "keine"
+   ],
+   [
+    "Wir arbeiten heute ___.",
+    "nicht"
+   ],
+   [
+    "Sie hat ___ Zeit.",
+    "keine"
+   ],
+   [
+    "Ich spreche ___ gut Englisch.",
+    "nicht"
+   ]
+  ]
+ },
+ "A1-6": {
+  "t": "Latihan A1-6 · Angka dalam kata",
+  "type": "fill",
+  "items": [
+   [
+    "34",
+    "vierunddreißig"
+   ],
+   [
+    "57",
+    "siebenundfünfzig"
+   ],
+   [
+    "99",
+    "neunundneunzig"
+   ],
+   [
+    "2026",
+    "zweitausendsechsundzwanzig"
+   ]
+  ]
+ },
+ "A1-7": {
+  "t": "Latihan A1-7 · Terjemahkan",
+  "type": "fill",
+  "items": [
+   [
+    "Nama saya Teguh.",
+    "Ich heiße Teguh.|Mein Name ist Teguh."
+   ],
+   [
+    "Saya berasal dari Indonesia dan tinggal di Bandung.",
+    "Ich komme aus Indonesien und wohne in Bandung.|Ich komme aus Indonesien und ich wohne in Bandung."
+   ],
+   [
+    "Saya bekerja sebagai developer.",
+    "Ich arbeite als Entwickler.|Ich arbeite als Softwareentwickler.|Ich arbeite als Developer.|Ich bin Entwickler.|Ich bin Softwareentwickler."
+   ],
+   [
+    "Apa kabar? – Baik, terima kasih.",
+    "Wie geht's? Gut, danke.|Wie geht es dir? Gut, danke.|Wie geht es Ihnen? Gut, danke.|Wie gehts? Gut, danke."
+   ],
+   [
+    "Berapa umurmu?",
+    "Wie alt bist du?|Wie alt sind Sie?"
+   ],
+   [
+    "Saya tidak punya waktu.",
+    "Ich habe keine Zeit."
+   ]
+  ]
+ },
+ "A2-1": {
+  "t": "Latihan A2-1 · Akkusativ atau Dativ",
+  "type": "fill",
+  "items": [
+   [
+    "Ich sehe ___ Mann. (der)",
+    "den"
+   ],
+   [
+    "Ich gebe ___ Frau das Buch. (die)",
+    "der"
+   ],
+   [
+    "Er hilft ___ Kind. (das)",
+    "dem"
+   ],
+   [
+    "Wir kaufen ___ Computer. (ein)",
+    "einen"
+   ],
+   [
+    "Ich fahre mit ___ Bus. (der)",
+    "dem"
+   ],
+   [
+    "Das Geschenk ist für ___ Mutter. (meine)",
+    "meine"
+   ],
+   [
+    "Sie wohnt bei ___ Eltern. (ihre, jamak)",
+    "ihren"
+   ],
+   [
+    "Ich danke ___. (du)",
+    "dir"
+   ]
+  ]
+ },
+ "A2-2": {
+  "t": "Latihan A2-2 · Wo atau Wohin?",
+  "type": "choice",
+  "opts": [
+   "dem",
+   "den",
+   "der",
+   "das"
+  ],
+  "items": [
+   [
+    "Das Buch liegt auf ___ Tisch. (der)",
+    "dem"
+   ],
+   [
+    "Ich lege das Buch auf ___ Tisch. (der)",
+    "den"
+   ],
+   [
+    "Wir gehen in ___ Kino. (das)",
+    "das"
+   ],
+   [
+    "Wir sind in ___ Kino. (das)",
+    "dem"
+   ],
+   [
+    "Das Bild hängt an ___ Wand. (die)",
+    "der"
+   ]
+  ]
+ },
+ "A2-3": {
+  "t": "Latihan A2-3 · Tulis ulang dengan modal",
+  "type": "fill",
+  "items": [
+   [
+    "Ich spreche Deutsch. (können)",
+    "Ich kann Deutsch sprechen."
+   ],
+   [
+    "Du arbeitest heute. (müssen)",
+    "Du musst heute arbeiten."
+   ],
+   [
+    "Er lernt Japanisch. (wollen)",
+    "Er will Japanisch lernen."
+   ],
+   [
+    "Wir trinken einen Kaffee. (möchten)",
+    "Wir möchten einen Kaffee trinken."
+   ]
+  ]
+ },
+ "A2-4": {
+  "t": "Latihan A2-4 · Kata kerja terpisah (tulis kedua bagian, mis. \"stehe auf\")",
+  "type": "fill",
+  "items": [
+   [
+    "(aufstehen) Ich ___ um 6 Uhr ___.",
+    "stehe auf"
+   ],
+   [
+    "(anrufen) Er ___ seine Mutter ___.",
+    "ruft an"
+   ],
+   [
+    "(einkaufen) Wir ___ am Samstag ___.",
+    "kaufen ein"
+   ],
+   [
+    "(mitkommen) ___ du ___?",
+    "Kommst mit"
+   ]
+  ]
+ },
+ "A2-5": {
+  "t": "Latihan A2-5 · Ubah ke Perfekt",
+  "type": "fill",
+  "items": [
+   [
+    "Ich arbeite viel.",
+    "Ich habe viel gearbeitet."
+   ],
+   [
+    "Er fährt nach Berlin.",
+    "Er ist nach Berlin gefahren."
+   ],
+   [
+    "Wir essen Pizza.",
+    "Wir haben Pizza gegessen."
+   ],
+   [
+    "Sie steht früh auf.",
+    "Sie ist früh aufgestanden."
+   ],
+   [
+    "Ich besuche meine Freunde.",
+    "Ich habe meine Freunde besucht."
+   ],
+   [
+    "Du studierst Informatik.",
+    "Du hast Informatik studiert."
+   ],
+   [
+    "Ihr kommt spät.",
+    "Ihr seid spät gekommen."
+   ],
+   [
+    "Ich verstehe das nicht.",
+    "Ich habe das nicht verstanden."
+   ]
+  ]
+ },
+ "A2-6": {
+  "t": "Latihan A2-6 · Gabungkan kalimat",
+  "type": "fill",
+  "items": [
+   [
+    "Ich lerne Deutsch. Ich will in Deutschland arbeiten. (weil)",
+    "Ich lerne Deutsch, weil ich in Deutschland arbeiten will."
+   ],
+   [
+    "Ich glaube. Er kommt morgen. (dass)",
+    "Ich glaube, dass er morgen kommt."
+   ],
+   [
+    "Ich bleibe zu Hause. Ich bin krank. (weil)",
+    "Ich bleibe zu Hause, weil ich krank bin."
+   ]
+  ]
+ },
+ "A2-7": {
+  "t": "Latihan A2-7 · Menulis",
+  "type": "write",
+  "lvl": "A2",
+  "task": "Ceritakan akhir pekanmu dalam 6 kalimat memakai Perfekt.",
+  "ex": "Am Samstag bin ich früh aufgestanden. Ich habe Kaffee getrunken und Deutsch gelernt. Am Nachmittag bin ich mit Freunden in die Stadt gefahren. Wir haben Nasi Goreng gegessen. Am Abend habe ich einen Film gesehen. Am Sonntag habe ich lange geschlafen."
+ },
+ "B-1": {
+  "t": "Latihan B-1 · Anak kalimat",
+  "type": "fill",
+  "items": [
+   [
+    "Ich gehe spazieren. Es regnet. (obwohl)",
+    "Ich gehe spazieren, obwohl es regnet."
+   ],
+   [
+    "Ich war ein Kind. Ich wohnte in einem Dorf. (mulai dengan Als)",
+    "Als ich ein Kind war, wohnte ich in einem Dorf.|Als ich ein Kind war, habe ich in einem Dorf gewohnt."
+   ],
+   [
+    "Ich habe Zeit. Ich lerne Deutsch. (mulai dengan Wenn)",
+    "Wenn ich Zeit habe, lerne ich Deutsch."
+   ],
+   [
+    "Ich spare Geld. Ich kann nach Deutschland reisen. (damit)",
+    "Ich spare Geld, damit ich nach Deutschland reisen kann."
+   ]
+  ]
+ },
+ "B-2": {
+  "t": "Latihan B-2 · Kata ganti relatif",
+  "type": "choice",
+  "opts": [
+   "der",
+   "die",
+   "das",
+   "den",
+   "dem",
+   "denen"
+  ],
+  "items": [
+   [
+    "Das ist der Kollege, ___ mir geholfen hat.",
+    "der"
+   ],
+   [
+    "Das ist die Frau, ___ ich gestern getroffen habe.",
+    "die"
+   ],
+   [
+    "Das ist das Projekt, an ___ ich arbeite.",
+    "dem"
+   ],
+   [
+    "Die Leute, ___ ich geholfen habe, waren nett.",
+    "denen"
+   ],
+   [
+    "Der Laptop, ___ ich gekauft habe, ist schnell.",
+    "den"
+   ]
+  ]
+ },
+ "B-3": {
+  "t": "Latihan B-3 · Akhiran kata sifat (tulis kata lengkap)",
+  "type": "fill",
+  "items": [
+   [
+    "Ich habe einen neu___ Laptop.",
+    "neuen"
+   ],
+   [
+    "Das ist ein gut___ Buch.",
+    "gutes"
+   ],
+   [
+    "Die klein___ Kinder spielen.",
+    "kleinen"
+   ],
+   [
+    "Er wohnt in einem groß___ Haus.",
+    "großen"
+   ],
+   [
+    "Der alt___ Mann liest.",
+    "alte"
+   ],
+   [
+    "Ich trinke gern kalt___ Wasser.",
+    "kaltes"
+   ],
+   [
+    "Ich arbeite mit der neu___ Kollegin.",
+    "neuen"
+   ]
+  ]
+ },
+ "B-4": {
+  "t": "Latihan B-4 · Konjunktiv II",
+  "type": "fill",
+  "items": [
+   [
+    "Ich habe kein Geld. Ich kaufe kein Auto. → Wenn ich …",
+    "Wenn ich Geld hätte, würde ich ein Auto kaufen.|Wenn ich Geld hätte, kaufte ich ein Auto."
+   ],
+   [
+    "Ich bin nicht in Berlin. Ich besuche dich nicht. → Wenn ich …",
+    "Wenn ich in Berlin wäre, würde ich dich besuchen.|Wenn ich in Berlin wäre, besuchte ich dich."
+   ],
+   [
+    "Ubah jadi sopan (Sie): Hilf mir!",
+    "Könnten Sie mir bitte helfen?|Könnten Sie mir helfen?|Würden Sie mir bitte helfen?"
+   ],
+   [
+    "Ich kann nicht gut Deutsch sprechen. → Ich wünschte, …",
+    "Ich wünschte, ich könnte gut Deutsch sprechen.|Ich wünschte, ich könnte Deutsch gut sprechen."
+   ]
+  ]
+ },
+ "B-5": {
+  "t": "Latihan B-5 · Passiv",
+  "type": "fill",
+  "items": [
+   [
+    "Man baut das Haus.",
+    "Das Haus wird gebaut."
+   ],
+   [
+    "Der Chef schreibt die E-Mail.",
+    "Die E-Mail wird vom Chef geschrieben.|Die E-Mail wird von dem Chef geschrieben."
+   ],
+   [
+    "Man reparierte den Server.",
+    "Der Server wurde repariert."
+   ],
+   [
+    "Man muss den Code testen.",
+    "Der Code muss getestet werden."
+   ]
+  ]
+ },
+ "B-6": {
+  "t": "Latihan B-6 · Präteritum",
+  "type": "fill",
+  "items": [
+   [
+    "Ich gehe nach Hause.",
+    "Ich ging nach Hause."
+   ],
+   [
+    "Er kommt spät.",
+    "Er kam spät."
+   ],
+   [
+    "Wir haben keine Zeit.",
+    "Wir hatten keine Zeit."
+   ],
+   [
+    "Sie kann nicht schlafen.",
+    "Sie konnte nicht schlafen."
+   ],
+   [
+    "Ich arbeite viel.",
+    "Ich arbeitete viel."
+   ]
+  ]
+ },
+ "B-15": {
+  "t": "Latihan B1.5 · Preposisi tetap",
+  "type": "choice",
+  "opts": [
+   "auf",
+   "an",
+   "für",
+   "über",
+   "vor"
+  ],
+  "items": [
+   [
+    "Ich warte ___ den Bus.",
+    "auf"
+   ],
+   [
+    "Ich denke oft ___ meine Familie.",
+    "an"
+   ],
+   [
+    "Ich freue mich ___ das Wochenende.",
+    "auf"
+   ],
+   [
+    "Ich interessiere mich ___ Technik.",
+    "für"
+   ],
+   [
+    "Wir sprechen ___ das Projekt.",
+    "über"
+   ],
+   [
+    "Ich habe Angst ___ der Prüfung.",
+    "vor"
+   ]
+  ]
+ },
+ "B-23": {
+  "t": "Latihan B2.3 · Genitiv dan pasangan kata",
+  "type": "fill",
+  "items": [
+   [
+    "Trotz ___ Regens gehe ich spazieren.",
+    "des"
+   ],
+   [
+    "Je mehr ich übe, ___ besser spreche ich.",
+    "desto"
+   ],
+   [
+    "Ich lerne Deutsch, ___ in Deutschland zu arbeiten.",
+    "um"
+   ],
+   [
+    "Ich habe keine Lust, heute ___ arbeiten.",
+    "zu"
+   ],
+   [
+    "Das ist das Auto ___ Vaters. (mein)",
+    "meines"
+   ]
+  ]
+ },
+ "B-7": {
+  "t": "Latihan B-7 · Menulis opini",
+  "type": "write",
+  "lvl": "B2",
+  "task": "Tulis ±150 kata tentang \"Homeoffice: Vorteile und Nachteile\". Pakai: Meiner Meinung nach…, Einerseits… andererseits…, Ein großer Vorteil ist, dass…, Zusammenfassend lässt sich sagen, dass…",
+  "ex": "Meiner Meinung nach hat das Homeoffice viele Vorteile. Einerseits spart man Zeit, weil man nicht ins Büro fahren muss. Andererseits fehlt oft der direkte Kontakt zu den Kollegen. … Zusammenfassend lässt sich sagen, dass eine Mischung aus Büro und Homeoffice am besten ist."
+ }
+}

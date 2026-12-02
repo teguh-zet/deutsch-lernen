@@ -1,0 +1,273 @@
+{
+ "phases": [
+  {
+   "id": "F",
+   "name": "Fondasi",
+   "time": "Minggu 1–2",
+   "target": "Bisa membaca kata apa pun dengan lafal benar."
+  },
+  {
+   "id": "A1",
+   "name": "A1",
+   "time": "Bulan 1–3",
+   "target": "Perkenalan diri 8–10 kalimat dan bertanya balik tanpa catatan."
+  },
+  {
+   "id": "A2",
+   "name": "A2",
+   "time": "Bulan 3–6",
+   "target": "Bercerita tentang kemarin dan rencana besok selama 2 menit."
+  },
+  {
+   "id": "B1",
+   "name": "B1",
+   "time": "Bulan 6–10",
+   "target": "Hidup dan bekerja dasar di Jerman, menulis email. Milestone: Goethe B1."
+  },
+  {
+   "id": "B2",
+   "name": "B2",
+   "time": "Bulan 10–18",
+   "target": "Memahami inti berita Tagesschau dan berdiskusi 10 menit tentang pekerjaan."
+  }
+ ],
+ "lessons": [
+  {
+   "id": "f1",
+   "phase": "F",
+   "title": "Pengucapan dan cara membaca",
+   "materials": [
+    "Huruf yang berbeda dari bahasa Indonesia",
+    "Gabungan huruf",
+    "Umlaut (ä, ö, ü)",
+    "Tekanan kata"
+   ],
+   "exercises": [
+    "F1"
+   ]
+  },
+  {
+   "id": "a11",
+   "phase": "A1",
+   "title": "Salam dan perkenalan",
+   "materials": [
+    "A1.1 Salam dan Perkenalan"
+   ],
+   "exercises": [
+    "A1-7"
+   ]
+  },
+  {
+   "id": "a12",
+   "phase": "A1",
+   "title": "Angka",
+   "materials": [
+    "A1.2 Angka"
+   ],
+   "exercises": [
+    "A1-6"
+   ]
+  },
+  {
+   "id": "a13",
+   "phase": "A1",
+   "title": "Kata ganti, sein dan haben",
+   "materials": [
+    "A1.3 Kata Ganti + sein (adalah) & haben (punya)"
+   ],
+   "exercises": [
+    "A1-1"
+   ]
+  },
+  {
+   "id": "a14",
+   "phase": "A1",
+   "title": "Konjugasi kata kerja",
+   "materials": [
+    "A1.4 Konjugasi Kata Kerja"
+   ],
+   "exercises": [
+    "A1-2"
+   ]
+  },
+  {
+   "id": "a15",
+   "phase": "A1",
+   "title": "Artikel der / die / das",
+   "materials": [
+    "A1.5 Artikel der / die / das"
+   ],
+   "exercises": [
+    "A1-3"
+   ]
+  },
+  {
+   "id": "a16",
+   "phase": "A1",
+   "title": "Urutan kata, kalimat tanya, negasi",
+   "materials": [
+    "A1.6 Urutan Kata & Kalimat Tanya"
+   ],
+   "exercises": [
+    "A1-4",
+    "A1-5"
+   ]
+  },
+  {
+   "id": "a21",
+   "phase": "A2",
+   "title": "Tiga kasus: Nominativ, Akkusativ, Dativ",
+   "materials": [
+    "A2.1 Tiga Kasus: Nominativ, Akkusativ, Dativ"
+   ],
+   "exercises": [
+    "A2-1"
+   ]
+  },
+  {
+   "id": "a22",
+   "phase": "A2",
+   "title": "Preposisi dan kasusnya",
+   "materials": [
+    "A2.2 Preposisi dan Kasusnya"
+   ],
+   "exercises": [
+    "A2-2"
+   ]
+  },
+  {
+   "id": "a23",
+   "phase": "A2",
+   "title": "Kata kerja modal",
+   "materials": [
+    "A2.3 Kata Kerja Modal"
+   ],
+   "exercises": [
+    "A2-3"
+   ]
+  },
+  {
+   "id": "a24",
+   "phase": "A2",
+   "title": "Kata kerja terpisah",
+   "materials": [
+    "A2.4 Kata Kerja Terpisah (Trennbare Verben)"
+   ],
+   "exercises": [
+    "A2-4"
+   ]
+  },
+  {
+   "id": "a25",
+   "phase": "A2",
+   "title": "Masa lampau: Perfekt",
+   "materials": [
+    "A2.5 Masa Lampau: Perfekt"
+   ],
+   "exercises": [
+    "A2-5",
+    "A2-7"
+   ]
+  },
+  {
+   "id": "a26",
+   "phase": "A2",
+   "title": "Kata sambung dan anak kalimat",
+   "materials": [
+    "A2.6 Kata Sambung dan Anak Kalimat"
+   ],
+   "exercises": [
+    "A2-6"
+   ]
+  },
+  {
+   "id": "b11",
+   "phase": "B1",
+   "title": "Anak kalimat lanjutan",
+   "materials": [
+    "B1.1 Anak Kalimat Lanjutan"
+   ],
+   "exercises": [
+    "B-1"
+   ]
+  },
+  {
+   "id": "b12",
+   "phase": "B1",
+   "title": "Kalimat relatif",
+   "materials": [
+    "B1.2 Kalimat Relatif (Relativsätze)"
+   ],
+   "exercises": [
+    "B-2"
+   ]
+  },
+  {
+   "id": "b13",
+   "phase": "B1",
+   "title": "Präteritum dan Futur",
+   "materials": [
+    "B1.3 Präteritum (bahasa tulis) dan Futur"
+   ],
+   "exercises": [
+    "B-6"
+   ]
+  },
+  {
+   "id": "b14",
+   "phase": "B1",
+   "title": "Deklinasi kata sifat",
+   "materials": [
+    "B1.4 Deklinasi Kata Sifat"
+   ],
+   "exercises": [
+    "B-3"
+   ]
+  },
+  {
+   "id": "b15",
+   "phase": "B1",
+   "title": "Kata kerja + preposisi tetap",
+   "materials": [
+    "B1.5 Kata Kerja + Preposisi Tetap"
+   ],
+   "exercises": [
+    "B-15"
+   ]
+  },
+  {
+   "id": "b21",
+   "phase": "B2",
+   "title": "Konjunktiv II",
+   "materials": [
+    "B2.1 Konjunktiv II (pengandaian & sopan)"
+   ],
+   "exercises": [
+    "B-4"
+   ]
+  },
+  {
+   "id": "b22",
+   "phase": "B2",
+   "title": "Kalimat pasif (Passiv)",
+   "materials": [
+    "B2.2 Kalimat Pasif (Passiv)"
+   ],
+   "exercises": [
+    "B-5"
+   ]
+  },
+  {
+   "id": "b23",
+   "phase": "B2",
+   "title": "Genitiv dan kata sambung dua bagian",
+   "materials": [
+    "B2.3 Genitiv dan Kata Sambung Dua Bagian"
+   ],
+   "exercises": [
+    "B-23",
+    "B-7"
+   ]
+  }
+ ]
+}

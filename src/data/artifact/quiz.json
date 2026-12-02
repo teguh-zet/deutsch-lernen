@@ -1,0 +1,365 @@
+[
+ {
+  "level": "A1",
+  "q": "Ich ___ aus Indonesien.",
+  "options": [
+   "komme",
+   "kommst",
+   "kommt",
+   "kommen"
+  ],
+  "explain": "ich → akhiran -e."
+ },
+ {
+  "level": "A1",
+  "q": "Woher ___ du?",
+  "options": [
+   "kommst",
+   "kommt",
+   "komme",
+   "kommen"
+  ],
+  "explain": "du → akhiran -st."
+ },
+ {
+  "level": "A1",
+  "q": "Er ___ ein Auto.",
+  "options": [
+   "hat",
+   "habt",
+   "hast",
+   "haben"
+  ],
+  "explain": "haben tidak beraturan: er hat."
+ },
+ {
+  "level": "A1",
+  "q": "Ihr ___ sehr nett.",
+  "options": [
+   "seid",
+   "sind",
+   "seit",
+   "ist"
+  ],
+  "explain": "sein untuk ihr = seid (seit = sejak)."
+ },
+ {
+  "level": "A1",
+  "q": "Ich habe ___ Zeit.",
+  "options": [
+   "keine",
+   "nicht",
+   "kein",
+   "keinen"
+  ],
+  "explain": "die Zeit → keine."
+ },
+ {
+  "level": "A1",
+  "q": "Das ist ___ mein Handy.",
+  "options": [
+   "nicht",
+   "kein",
+   "keine",
+   "keinen"
+  ],
+  "explain": "Ada kata kepunyaan (mein) → nicht."
+ },
+ {
+  "level": "A1",
+  "q": "Heute ___ Deutsch.",
+  "options": [
+   "lerne ich",
+   "ich lerne",
+   "lernen ich",
+   "ich lernen"
+  ],
+  "explain": "Kata kerja selalu di posisi ke-2."
+ },
+ {
+  "level": "A2",
+  "q": "Ich habe ___ Bruder.",
+  "options": [
+   "einen",
+   "ein",
+   "einem",
+   "eine"
+  ],
+  "explain": "haben + Akkusativ; maskulin → einen."
+ },
+ {
+  "level": "A2",
+  "q": "Ich fahre mit ___ Bus.",
+  "options": [
+   "dem",
+   "den",
+   "der",
+   "des"
+  ],
+  "explain": "mit selalu Dativ."
+ },
+ {
+  "level": "A2",
+  "q": "Das Buch liegt auf ___ Tisch.",
+  "options": [
+   "dem",
+   "den",
+   "der",
+   "das"
+  ],
+  "explain": "Wo? → Dativ."
+ },
+ {
+  "level": "A2",
+  "q": "Ich lege das Buch auf ___ Tisch.",
+  "options": [
+   "den",
+   "dem",
+   "der",
+   "das"
+  ],
+  "explain": "Wohin? → Akkusativ."
+ },
+ {
+  "level": "A2",
+  "q": "Ich gehe heute ___ Kino.",
+  "options": [
+   "ins",
+   "im",
+   "in der",
+   "zum Kino in"
+  ],
+  "explain": "Wohin? → in das = ins."
+ },
+ {
+  "level": "A2",
+  "q": "Ich helfe ___. (du)",
+  "options": [
+   "dir",
+   "dich",
+   "du",
+   "dein"
+  ],
+  "explain": "helfen + Dativ."
+ },
+ {
+  "level": "A2",
+  "q": "Das Geschenk ist für ___. (er)",
+  "options": [
+   "ihn",
+   "ihm",
+   "er",
+   "sein"
+  ],
+  "explain": "für + Akkusativ."
+ },
+ {
+  "level": "A2",
+  "q": "Ich ___ heute lange arbeiten.",
+  "options": [
+   "muss",
+   "musst",
+   "müssen",
+   "müsst"
+  ],
+  "explain": "Modal untuk ich: muss."
+ },
+ {
+  "level": "A2",
+  "q": "Er ___ um 6 Uhr ___. (aufstehen)",
+  "options": [
+   "steht … auf",
+   "aufsteht … –",
+   "stehen … auf",
+   "steht … an"
+  ],
+  "explain": "Awalan auf- pindah ke akhir."
+ },
+ {
+  "level": "A2",
+  "q": "Gestern ___ ich nach Jakarta gefahren.",
+  "options": [
+   "bin",
+   "habe",
+   "war",
+   "hat"
+  ],
+  "explain": "Gerak → Perfekt dengan sein."
+ },
+ {
+  "level": "A2",
+  "q": "Ich habe gestern Pizza ___.",
+  "options": [
+   "gegessen",
+   "geessen",
+   "gegesst",
+   "essen"
+  ],
+  "explain": "essen → gegessen."
+ },
+ {
+  "level": "A2",
+  "q": "Ich lerne Deutsch, weil ich in Deutschland arbeiten ___.",
+  "options": [
+   "will",
+   "wollen",
+   "möchtest",
+   "kann zu"
+  ],
+  "explain": "weil → kata kerja ke akhir."
+ },
+ {
+  "level": "B1",
+  "q": "Wenn ich Zeit habe, ___ Deutsch.",
+  "options": [
+   "lerne ich",
+   "ich lerne",
+   "ich lernen",
+   "lernen ich"
+  ],
+  "explain": "Anak kalimat di depan → kata kerja dulu."
+ },
+ {
+  "level": "B1",
+  "q": "Der Mann, ___ dort steht, ist mein Chef.",
+  "options": [
+   "der",
+   "den",
+   "dem",
+   "die"
+  ],
+  "explain": "Subjek, maskulin → der."
+ },
+ {
+  "level": "B1",
+  "q": "Das ist die Frau, ___ ich geholfen habe.",
+  "options": [
+   "der",
+   "die",
+   "den",
+   "denen"
+  ],
+  "explain": "helfen + Dativ, feminin → der."
+ },
+ {
+  "level": "B1",
+  "q": "Ich habe einen ___ Laptop.",
+  "options": [
+   "neuen",
+   "neue",
+   "neuer",
+   "neues"
+  ],
+  "explain": "Akk maskulin → -en."
+ },
+ {
+  "level": "B1",
+  "q": "Das ist ein ___ Buch.",
+  "options": [
+   "gutes",
+   "guter",
+   "gute",
+   "guten"
+  ],
+  "explain": "Netral setelah ein → -es."
+ },
+ {
+  "level": "B1",
+  "q": "Als ich ein Kind ___, wohnte ich in einem Dorf.",
+  "options": [
+   "war",
+   "bin",
+   "wäre",
+   "wurde"
+  ],
+  "explain": "als + masa lalu → war."
+ },
+ {
+  "level": "B1",
+  "q": "Ich warte ___ den Bus.",
+  "options": [
+   "auf",
+   "für",
+   "an",
+   "über"
+  ],
+  "explain": "warten auf."
+ },
+ {
+  "level": "B1",
+  "q": "Ich interessiere mich ___ Technik.",
+  "options": [
+   "für",
+   "auf",
+   "an",
+   "mit"
+  ],
+  "explain": "sich interessieren für."
+ },
+ {
+  "level": "B2",
+  "q": "Wenn ich Geld ___, würde ich mehr reisen.",
+  "options": [
+   "hätte",
+   "habe",
+   "hatte",
+   "hätten"
+  ],
+  "explain": "Konjunktiv II: hätte."
+ },
+ {
+  "level": "B2",
+  "q": "___ Sie mir bitte helfen?",
+  "options": [
+   "Könnten",
+   "Konnten",
+   "Kann",
+   "Können zu"
+  ],
+  "explain": "Sopan: Könnten Sie …?"
+ },
+ {
+  "level": "B2",
+  "q": "Der Server ___ gestern repariert.",
+  "options": [
+   "wurde",
+   "wird",
+   "ist",
+   "hat"
+  ],
+  "explain": "Passiv Präteritum: wurde."
+ },
+ {
+  "level": "B2",
+  "q": "Trotz ___ Regens gehe ich spazieren.",
+  "options": [
+   "des",
+   "dem",
+   "den",
+   "der"
+  ],
+  "explain": "trotz + Genitiv."
+ },
+ {
+  "level": "B2",
+  "q": "Je mehr ich übe, ___ besser spreche ich.",
+  "options": [
+   "desto",
+   "als",
+   "dann",
+   "so"
+  ],
+  "explain": "je … desto."
+ },
+ {
+  "level": "B2",
+  "q": "Ich habe keine Lust, heute ___.",
+  "options": [
+   "zu arbeiten",
+   "arbeiten",
+   "zu arbeite",
+   "arbeiten zu"
+  ],
+  "explain": "Infinitif dengan zu."
+ }
+]

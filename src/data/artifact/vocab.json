@@ -1,0 +1,1083 @@
+{
+ "nouns": [
+  {
+   "a": "der",
+   "w": "Tisch",
+   "m": "meja"
+  },
+  {
+   "a": "der",
+   "w": "Stuhl",
+   "m": "kursi"
+  },
+  {
+   "a": "der",
+   "w": "Mann",
+   "m": "pria, suami"
+  },
+  {
+   "a": "der",
+   "w": "Vater",
+   "m": "ayah"
+  },
+  {
+   "a": "der",
+   "w": "Bruder",
+   "m": "saudara laki-laki"
+  },
+  {
+   "a": "der",
+   "w": "Sohn",
+   "m": "anak laki-laki"
+  },
+  {
+   "a": "der",
+   "w": "Tag",
+   "m": "hari"
+  },
+  {
+   "a": "der",
+   "w": "Monat",
+   "m": "bulan"
+  },
+  {
+   "a": "der",
+   "w": "Montag",
+   "m": "Senin"
+  },
+  {
+   "a": "der",
+   "w": "Januar",
+   "m": "Januari"
+  },
+  {
+   "a": "der",
+   "w": "Morgen",
+   "m": "pagi"
+  },
+  {
+   "a": "der",
+   "w": "Abend",
+   "m": "malam"
+  },
+  {
+   "a": "der",
+   "w": "Schlüssel",
+   "m": "kunci"
+  },
+  {
+   "a": "der",
+   "w": "Schrank",
+   "m": "lemari"
+  },
+  {
+   "a": "der",
+   "w": "Laptop",
+   "m": "laptop"
+  },
+  {
+   "a": "der",
+   "w": "Computer",
+   "m": "komputer"
+  },
+  {
+   "a": "der",
+   "w": "Stift",
+   "m": "pena"
+  },
+  {
+   "a": "der",
+   "w": "Kaffee",
+   "m": "kopi"
+  },
+  {
+   "a": "der",
+   "w": "Tee",
+   "m": "teh"
+  },
+  {
+   "a": "der",
+   "w": "Saft",
+   "m": "jus"
+  },
+  {
+   "a": "der",
+   "w": "Reis",
+   "m": "nasi"
+  },
+  {
+   "a": "der",
+   "w": "Fisch",
+   "m": "ikan"
+  },
+  {
+   "a": "der",
+   "w": "Apfel",
+   "m": "apel"
+  },
+  {
+   "a": "der",
+   "w": "Käse",
+   "m": "keju"
+  },
+  {
+   "a": "der",
+   "w": "Zucker",
+   "m": "gula"
+  },
+  {
+   "a": "der",
+   "w": "Bahnhof",
+   "m": "stasiun"
+  },
+  {
+   "a": "der",
+   "w": "Flughafen",
+   "m": "bandara"
+  },
+  {
+   "a": "der",
+   "w": "Zug",
+   "m": "kereta"
+  },
+  {
+   "a": "der",
+   "w": "Supermarkt",
+   "m": "supermarket"
+  },
+  {
+   "a": "der",
+   "w": "Beruf",
+   "m": "profesi"
+  },
+  {
+   "a": "der",
+   "w": "Termin",
+   "m": "janji, jadwal"
+  },
+  {
+   "a": "der",
+   "w": "Chef",
+   "m": "atasan"
+  },
+  {
+   "a": "der",
+   "w": "Kollege",
+   "m": "rekan kerja (lk)"
+  },
+  {
+   "a": "der",
+   "w": "Lehrer",
+   "m": "guru"
+  },
+  {
+   "a": "der",
+   "w": "Fehler",
+   "m": "kesalahan, error"
+  },
+  {
+   "a": "der",
+   "w": "Lebenslauf",
+   "m": "CV"
+  },
+  {
+   "a": "der",
+   "w": "Freund",
+   "m": "teman (lk)"
+  },
+  {
+   "a": "der",
+   "w": "Nachbar",
+   "m": "tetangga"
+  },
+  {
+   "a": "der",
+   "w": "Mensch",
+   "m": "manusia"
+  },
+  {
+   "a": "der",
+   "w": "Boden",
+   "m": "lantai"
+  },
+  {
+   "a": "der",
+   "w": "Winter",
+   "m": "musim dingin"
+  },
+  {
+   "a": "der",
+   "w": "Sommer",
+   "m": "musim panas"
+  },
+  {
+   "a": "die",
+   "w": "Frau",
+   "m": "wanita, istri"
+  },
+  {
+   "a": "die",
+   "w": "Mutter",
+   "m": "ibu"
+  },
+  {
+   "a": "die",
+   "w": "Schwester",
+   "m": "saudara perempuan"
+  },
+  {
+   "a": "die",
+   "w": "Tochter",
+   "m": "anak perempuan"
+  },
+  {
+   "a": "die",
+   "w": "Familie",
+   "m": "keluarga"
+  },
+  {
+   "a": "die",
+   "w": "Woche",
+   "m": "minggu"
+  },
+  {
+   "a": "die",
+   "w": "Stunde",
+   "m": "jam (durasi)"
+  },
+  {
+   "a": "die",
+   "w": "Minute",
+   "m": "menit"
+  },
+  {
+   "a": "die",
+   "w": "Uhr",
+   "m": "jam, pukul"
+  },
+  {
+   "a": "die",
+   "w": "Nacht",
+   "m": "malam"
+  },
+  {
+   "a": "die",
+   "w": "Wohnung",
+   "m": "apartemen"
+  },
+  {
+   "a": "die",
+   "w": "Küche",
+   "m": "dapur"
+  },
+  {
+   "a": "die",
+   "w": "Tür",
+   "m": "pintu"
+  },
+  {
+   "a": "die",
+   "w": "Lampe",
+   "m": "lampu"
+  },
+  {
+   "a": "die",
+   "w": "Tasche",
+   "m": "tas"
+  },
+  {
+   "a": "die",
+   "w": "Kleidung",
+   "m": "pakaian"
+  },
+  {
+   "a": "die",
+   "w": "Milch",
+   "m": "susu"
+  },
+  {
+   "a": "die",
+   "w": "Banane",
+   "m": "pisang"
+  },
+  {
+   "a": "die",
+   "w": "Rechnung",
+   "m": "tagihan"
+  },
+  {
+   "a": "die",
+   "w": "Stadt",
+   "m": "kota"
+  },
+  {
+   "a": "die",
+   "w": "Straße",
+   "m": "jalan"
+  },
+  {
+   "a": "die",
+   "w": "Haltestelle",
+   "m": "halte"
+  },
+  {
+   "a": "die",
+   "w": "Fahrkarte",
+   "m": "tiket"
+  },
+  {
+   "a": "die",
+   "w": "Apotheke",
+   "m": "apotek"
+  },
+  {
+   "a": "die",
+   "w": "Bank",
+   "m": "bank"
+  },
+  {
+   "a": "die",
+   "w": "Polizei",
+   "m": "polisi"
+  },
+  {
+   "a": "die",
+   "w": "Arbeit",
+   "m": "pekerjaan"
+  },
+  {
+   "a": "die",
+   "w": "Firma",
+   "m": "perusahaan"
+  },
+  {
+   "a": "die",
+   "w": "Besprechung",
+   "m": "rapat"
+  },
+  {
+   "a": "die",
+   "w": "Aufgabe",
+   "m": "tugas"
+  },
+  {
+   "a": "die",
+   "w": "Erfahrung",
+   "m": "pengalaman"
+  },
+  {
+   "a": "die",
+   "w": "Bewerbung",
+   "m": "lamaran kerja"
+  },
+  {
+   "a": "die",
+   "w": "Stelle",
+   "m": "posisi, lowongan"
+  },
+  {
+   "a": "die",
+   "w": "Datenbank",
+   "m": "basis data"
+  },
+  {
+   "a": "die",
+   "w": "Schnittstelle",
+   "m": "antarmuka, API"
+  },
+  {
+   "a": "die",
+   "w": "Nachricht",
+   "m": "pesan"
+  },
+  {
+   "a": "die",
+   "w": "Anwendung",
+   "m": "aplikasi"
+  },
+  {
+   "a": "die",
+   "w": "Sicherheit",
+   "m": "keamanan"
+  },
+  {
+   "a": "die",
+   "w": "Zeitung",
+   "m": "koran"
+  },
+  {
+   "a": "die",
+   "w": "Freiheit",
+   "m": "kebebasan"
+  },
+  {
+   "a": "die",
+   "w": "Information",
+   "m": "informasi"
+  },
+  {
+   "a": "die",
+   "w": "Universität",
+   "m": "universitas"
+  },
+  {
+   "a": "die",
+   "w": "Sprache",
+   "m": "bahasa"
+  },
+  {
+   "a": "die",
+   "w": "Frage",
+   "m": "pertanyaan"
+  },
+  {
+   "a": "die",
+   "w": "Antwort",
+   "m": "jawaban"
+  },
+  {
+   "a": "die",
+   "w": "Wand",
+   "m": "dinding"
+  },
+  {
+   "a": "die",
+   "w": "Moschee",
+   "m": "masjid"
+  },
+  {
+   "a": "das",
+   "w": "Kind",
+   "m": "anak"
+  },
+  {
+   "a": "das",
+   "w": "Baby",
+   "m": "bayi"
+  },
+  {
+   "a": "das",
+   "w": "Haus",
+   "m": "rumah"
+  },
+  {
+   "a": "das",
+   "w": "Zimmer",
+   "m": "kamar"
+  },
+  {
+   "a": "das",
+   "w": "Bad",
+   "m": "kamar mandi"
+  },
+  {
+   "a": "das",
+   "w": "Bett",
+   "m": "kasur"
+  },
+  {
+   "a": "das",
+   "w": "Fenster",
+   "m": "jendela"
+  },
+  {
+   "a": "das",
+   "w": "Handy",
+   "m": "HP"
+  },
+  {
+   "a": "das",
+   "w": "Geld",
+   "m": "uang"
+  },
+  {
+   "a": "das",
+   "w": "Buch",
+   "m": "buku"
+  },
+  {
+   "a": "das",
+   "w": "Licht",
+   "m": "cahaya"
+  },
+  {
+   "a": "das",
+   "w": "Essen",
+   "m": "makanan"
+  },
+  {
+   "a": "das",
+   "w": "Wasser",
+   "m": "air"
+  },
+  {
+   "a": "das",
+   "w": "Brot",
+   "m": "roti"
+  },
+  {
+   "a": "das",
+   "w": "Brötchen",
+   "m": "roti kecil"
+  },
+  {
+   "a": "das",
+   "w": "Fleisch",
+   "m": "daging"
+  },
+  {
+   "a": "das",
+   "w": "Hähnchen",
+   "m": "ayam"
+  },
+  {
+   "a": "das",
+   "w": "Ei",
+   "m": "telur"
+  },
+  {
+   "a": "das",
+   "w": "Gemüse",
+   "m": "sayur"
+  },
+  {
+   "a": "das",
+   "w": "Obst",
+   "m": "buah"
+  },
+  {
+   "a": "das",
+   "w": "Salz",
+   "m": "garam"
+  },
+  {
+   "a": "das",
+   "w": "Frühstück",
+   "m": "sarapan"
+  },
+  {
+   "a": "das",
+   "w": "Dorf",
+   "m": "desa"
+  },
+  {
+   "a": "das",
+   "w": "Auto",
+   "m": "mobil"
+  },
+  {
+   "a": "das",
+   "w": "Fahrrad",
+   "m": "sepeda"
+  },
+  {
+   "a": "das",
+   "w": "Geschäft",
+   "m": "toko"
+  },
+  {
+   "a": "das",
+   "w": "Restaurant",
+   "m": "restoran"
+  },
+  {
+   "a": "das",
+   "w": "Krankenhaus",
+   "m": "rumah sakit"
+  },
+  {
+   "a": "das",
+   "w": "Büro",
+   "m": "kantor"
+  },
+  {
+   "a": "das",
+   "w": "Projekt",
+   "m": "proyek"
+  },
+  {
+   "a": "das",
+   "w": "Gehalt",
+   "m": "gaji"
+  },
+  {
+   "a": "das",
+   "w": "Netzwerk",
+   "m": "jaringan"
+  },
+  {
+   "a": "das",
+   "w": "Konto",
+   "m": "rekening, akun"
+  },
+  {
+   "a": "das",
+   "w": "Mädchen",
+   "m": "anak perempuan"
+  },
+  {
+   "a": "das",
+   "w": "Studium",
+   "m": "kuliah"
+  },
+  {
+   "a": "das",
+   "w": "Dokument",
+   "m": "dokumen"
+  },
+  {
+   "a": "das",
+   "w": "Jahr",
+   "m": "tahun"
+  },
+  {
+   "a": "das",
+   "w": "Wochenende",
+   "m": "akhir pekan"
+  },
+  {
+   "a": "das",
+   "w": "Problem",
+   "m": "masalah"
+  },
+  {
+   "a": "das",
+   "w": "Land",
+   "m": "negara"
+  },
+  {
+   "a": "das",
+   "w": "Wetter",
+   "m": "cuaca"
+  }
+ ],
+ "verbs": [
+  {
+   "a": "",
+   "w": "sein",
+   "m": "adalah"
+  },
+  {
+   "a": "",
+   "w": "haben",
+   "m": "punya"
+  },
+  {
+   "a": "",
+   "w": "werden",
+   "m": "menjadi"
+  },
+  {
+   "a": "",
+   "w": "können",
+   "m": "bisa"
+  },
+  {
+   "a": "",
+   "w": "müssen",
+   "m": "harus"
+  },
+  {
+   "a": "",
+   "w": "sagen",
+   "m": "berkata"
+  },
+  {
+   "a": "",
+   "w": "machen",
+   "m": "membuat, melakukan"
+  },
+  {
+   "a": "",
+   "w": "geben",
+   "m": "memberi"
+  },
+  {
+   "a": "",
+   "w": "kommen",
+   "m": "datang"
+  },
+  {
+   "a": "",
+   "w": "gehen",
+   "m": "pergi"
+  },
+  {
+   "a": "",
+   "w": "wissen",
+   "m": "tahu"
+  },
+  {
+   "a": "",
+   "w": "sehen",
+   "m": "melihat"
+  },
+  {
+   "a": "",
+   "w": "stehen",
+   "m": "berdiri"
+  },
+  {
+   "a": "",
+   "w": "finden",
+   "m": "menemukan"
+  },
+  {
+   "a": "",
+   "w": "bleiben",
+   "m": "tetap, tinggal"
+  },
+  {
+   "a": "",
+   "w": "liegen",
+   "m": "terletak"
+  },
+  {
+   "a": "",
+   "w": "heißen",
+   "m": "bernama"
+  },
+  {
+   "a": "",
+   "w": "denken",
+   "m": "berpikir"
+  },
+  {
+   "a": "",
+   "w": "nehmen",
+   "m": "mengambil"
+  },
+  {
+   "a": "",
+   "w": "glauben",
+   "m": "percaya"
+  },
+  {
+   "a": "",
+   "w": "sprechen",
+   "m": "berbicara"
+  },
+  {
+   "a": "",
+   "w": "bringen",
+   "m": "membawa"
+  },
+  {
+   "a": "",
+   "w": "leben",
+   "m": "hidup"
+  },
+  {
+   "a": "",
+   "w": "fahren",
+   "m": "berkendara"
+  },
+  {
+   "a": "",
+   "w": "fragen",
+   "m": "bertanya"
+  },
+  {
+   "a": "",
+   "w": "kennen",
+   "m": "mengenal"
+  },
+  {
+   "a": "",
+   "w": "spielen",
+   "m": "bermain"
+  },
+  {
+   "a": "",
+   "w": "arbeiten",
+   "m": "bekerja"
+  },
+  {
+   "a": "",
+   "w": "brauchen",
+   "m": "butuh"
+  },
+  {
+   "a": "",
+   "w": "lernen",
+   "m": "belajar"
+  },
+  {
+   "a": "",
+   "w": "verstehen",
+   "m": "paham"
+  },
+  {
+   "a": "",
+   "w": "bekommen",
+   "m": "mendapat"
+  },
+  {
+   "a": "",
+   "w": "beginnen",
+   "m": "mulai"
+  },
+  {
+   "a": "",
+   "w": "erzählen",
+   "m": "bercerita"
+  },
+  {
+   "a": "",
+   "w": "versuchen",
+   "m": "mencoba"
+  },
+  {
+   "a": "",
+   "w": "schreiben",
+   "m": "menulis"
+  },
+  {
+   "a": "",
+   "w": "laufen",
+   "m": "berjalan, berlari"
+  },
+  {
+   "a": "",
+   "w": "erklären",
+   "m": "menjelaskan"
+  },
+  {
+   "a": "",
+   "w": "essen",
+   "m": "makan"
+  },
+  {
+   "a": "",
+   "w": "trinken",
+   "m": "minum"
+  },
+  {
+   "a": "",
+   "w": "kaufen",
+   "m": "membeli"
+  },
+  {
+   "a": "",
+   "w": "bezahlen",
+   "m": "membayar"
+  },
+  {
+   "a": "",
+   "w": "schlafen",
+   "m": "tidur"
+  },
+  {
+   "a": "",
+   "w": "warten",
+   "m": "menunggu"
+  },
+  {
+   "a": "",
+   "w": "helfen",
+   "m": "menolong"
+  },
+  {
+   "a": "",
+   "w": "suchen",
+   "m": "mencari"
+  },
+  {
+   "a": "",
+   "w": "öffnen",
+   "m": "membuka"
+  },
+  {
+   "a": "",
+   "w": "schließen",
+   "m": "menutup"
+  },
+  {
+   "a": "",
+   "w": "lesen",
+   "m": "membaca"
+  },
+  {
+   "a": "",
+   "w": "hören",
+   "m": "mendengar"
+  },
+  {
+   "a": "",
+   "w": "wohnen",
+   "m": "bertempat tinggal"
+  },
+  {
+   "a": "",
+   "w": "vergessen",
+   "m": "lupa"
+  },
+  {
+   "a": "",
+   "w": "zeigen",
+   "m": "menunjukkan"
+  },
+  {
+   "a": "",
+   "w": "anfangen",
+   "m": "memulai"
+  },
+  {
+   "a": "",
+   "w": "aufstehen",
+   "m": "bangun tidur"
+  },
+  {
+   "a": "",
+   "w": "anrufen",
+   "m": "menelepon"
+  },
+  {
+   "a": "",
+   "w": "einkaufen",
+   "m": "berbelanja"
+  },
+  {
+   "a": "",
+   "w": "entwickeln",
+   "m": "mengembangkan"
+  },
+  {
+   "a": "",
+   "w": "speichern",
+   "m": "menyimpan"
+  },
+  {
+   "a": "",
+   "w": "löschen",
+   "m": "menghapus"
+  }
+ ],
+ "phrases": [
+  {
+   "a": "",
+   "w": "Wie geht's?",
+   "m": "Apa kabar?"
+  },
+  {
+   "a": "",
+   "w": "Ich heiße …",
+   "m": "Nama saya …"
+  },
+  {
+   "a": "",
+   "w": "Ich komme aus Indonesien.",
+   "m": "Saya berasal dari Indonesia."
+  },
+  {
+   "a": "",
+   "w": "Ich verstehe nicht.",
+   "m": "Saya tidak paham."
+  },
+  {
+   "a": "",
+   "w": "Langsamer, bitte.",
+   "m": "Tolong lebih pelan."
+  },
+  {
+   "a": "",
+   "w": "Wie bitte?",
+   "m": "Maaf, apa?"
+  },
+  {
+   "a": "",
+   "w": "Kein Problem.",
+   "m": "Tidak masalah."
+  },
+  {
+   "a": "",
+   "w": "Alles klar.",
+   "m": "Oke, beres."
+  },
+  {
+   "a": "",
+   "w": "Keine Ahnung.",
+   "m": "Tidak tahu."
+  },
+  {
+   "a": "",
+   "w": "Macht nichts.",
+   "m": "Tidak apa-apa."
+  },
+  {
+   "a": "",
+   "w": "Gern geschehen.",
+   "m": "Sama-sama."
+  },
+  {
+   "a": "",
+   "w": "Das stimmt.",
+   "m": "Itu benar."
+  },
+  {
+   "a": "",
+   "w": "Viel Glück!",
+   "m": "Semoga beruntung!"
+  },
+  {
+   "a": "",
+   "w": "Gute Besserung!",
+   "m": "Semoga cepat sembuh!"
+  },
+  {
+   "a": "",
+   "w": "Herzlichen Glückwunsch!",
+   "m": "Selamat!"
+  },
+  {
+   "a": "",
+   "w": "Guten Appetit!",
+   "m": "Selamat makan!"
+  },
+  {
+   "a": "",
+   "w": "Schönes Wochenende!",
+   "m": "Selamat berakhir pekan!"
+  },
+  {
+   "a": "",
+   "w": "Bis morgen!",
+   "m": "Sampai besok!"
+  },
+  {
+   "a": "",
+   "w": "Was bedeutet das?",
+   "m": "Apa artinya itu?"
+  },
+  {
+   "a": "",
+   "w": "Wie sagt man das auf Deutsch?",
+   "m": "Apa bahasa Jermannya?"
+  },
+  {
+   "a": "",
+   "w": "Können Sie das bitte wiederholen?",
+   "m": "Bisa tolong diulang?"
+  },
+  {
+   "a": "",
+   "w": "Ich hätte gern einen Kaffee.",
+   "m": "Saya mau kopi satu."
+  },
+  {
+   "a": "",
+   "w": "Wie viel kostet das?",
+   "m": "Berapa harganya?"
+  },
+  {
+   "a": "",
+   "w": "Wo ist der Bahnhof?",
+   "m": "Di mana stasiun?"
+  },
+  {
+   "a": "",
+   "w": "Ich bin mir nicht sicher.",
+   "m": "Saya tidak yakin."
+  }
+ ]
+}

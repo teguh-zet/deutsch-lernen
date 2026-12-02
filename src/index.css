@@ -1,0 +1,218 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/inter';
+@import '@fontsource/archivo/700.css';
+@import '@fontsource/archivo/800.css';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Token warna: identitas prototipe (hitam–merah–emas) + warna gender der/die/das */
+:root {
+  --bg: #f4f4f2;
+  --surface: #ffffff;
+  --surface-2: #f8f8f6;
+  --ink: #141414;
+  --mute: #5b5b62;
+  --line: #e1e1de;
+  --band: #121212;
+  --red: #d4141c;
+  --gold: #f5c400;
+  --soft: #fff8d6;
+  --der: #1f5fd6;
+  --die: #c81e1e;
+  --das: #13853f;
+  --ok: #13853f;
+  --bad: #c81e1e;
+  color-scheme: light;
+}
+.dark {
+  --bg: #111113;
+  --surface: #1c1c20;
+  --surface-2: #232328;
+  --ink: #f1f1f1;
+  --mute: #a8a8b0;
+  --line: #2e2e35;
+  --soft: #2b2612;
+  --der: #78a6ff;
+  --die: #ff8080;
+  --das: #55d58a;
+  --ok: #55d58a;
+  --bad: #ff8080;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --font-sans: 'Inter Variable', system-ui, sans-serif;
+  --font-display: 'Archivo', 'Inter Variable', system-ui, sans-serif;
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-ink: var(--ink);
+  --color-mute: var(--mute);
+  --color-line: var(--line);
+  --color-band: var(--band);
+  --color-red: var(--red);
+  --color-gold: var(--gold);
+  --color-soft: var(--soft);
+  --color-der: var(--der);
+  --color-die: var(--die);
+  --color-das: var(--das);
+  --color-ok: var(--ok);
+  --color-bad: var(--bad);
+}
+
+@layer base {
+html,
+body {
+  background: var(--bg);
+  color: var(--ink);
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior-y: none;
+}
+body {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.55;
+  overflow-x: clip;
+}
+button {
+  cursor: pointer;
+  touch-action: manipulation;
+}
+:is(button, input, textarea, select, a, summary):focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 2px;
+}
+}
+
+/* Konten HTML materi dari artefak */
+.prose-mat h3 {
+  font: 700 18px/1.3 var(--font-display);
+  margin: 22px 0 8px;
+  padding-left: 10px;
+  border-left: 4px solid var(--gold);
+}
+.prose-mat p,
+.prose-mat li {
+  max-width: 68ch;
+  margin: 8px 0;
+}
+.prose-mat ul,
+.prose-mat ol {
+  padding-left: 22px;
+  list-style: revert;
+}
+.prose-mat a {
+  color: var(--der);
+  text-decoration: underline;
+}
+.prose-mat .scroll {
+  overflow-x: auto;
+  margin: 10px 0;
+}
+.prose-mat table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 15px;
+  min-width: 360px;
+}
+.prose-mat th {
+  text-align: left;
+  padding: 7px 8px;
+  border-bottom: 2px solid var(--ink);
+  font-weight: 600;
+  white-space: nowrap;
+}
+.prose-mat td {
+  padding: 7px 8px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+.prose-mat strong {
+  font-weight: 650;
+}
+.prose-mat .say-inline {
+  display: inline-grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  margin-left: 2px;
+  vertical-align: middle;
+  color: var(--mute);
+  border-radius: 8px;
+}
+.prose-mat .road {
+  display: grid;
+  margin: 14px 0;
+}
+.prose-mat .ph {
+  display: grid;
+  grid-template-columns: minmax(0, 96px) minmax(0, 1fr);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--surface);
+}
+.prose-mat .pn {
+  display: grid;
+  place-content: center;
+  text-align: center;
+  padding: 10px 6px;
+  border-right: 1px solid var(--line);
+}
+.prose-mat .pn b {
+  font: 800 17px var(--font-display);
+}
+.prose-mat .pn span,
+.prose-mat .pd .m {
+  font-size: 13px;
+  color: var(--mute);
+}
+.prose-mat .pd {
+  display: grid;
+  gap: 2px;
+  padding: 12px 14px;
+  font-size: 14px;
+}
+.prose-mat .gt {
+  position: relative;
+  margin-left: 44px;
+  padding: 10px 0 10px 22px;
+  font-size: 14px;
+  color: var(--mute);
+  border-left: 2px dashed var(--line);
+}
+
+@keyframes pop {
+  0% {
+    transform: scale(0.96);
+    opacity: 0.4;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+.animate-pop {
+  animation: pop 0.18s ease-out;
+}
+@keyframes shake {
+  20%,
+  60% {
+    transform: translateX(-5px);
+  }
+  40%,
+  80% {
+    transform: translateX(5px);
+  }
+}
+.animate-shake {
+  animation: shake 0.3s ease-in-out;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
