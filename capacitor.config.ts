@@ -9,6 +9,11 @@ const config: CapacitorConfig = {
   android: {
     // izinkan http://localhost saat live-reload; build rilis tetap memuat file lokal
     allowMixedContent: false,
+    // Privasi: WebView tidak bisa diinspeksi dari komputer lain lewat USB
+    webContentsDebuggingEnabled: false,
+  },
+  ios: {
+    webContentsDebuggingEnabled: false,
   },
   plugins: {
     SplashScreen: {

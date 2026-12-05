@@ -13,12 +13,19 @@ export function downloadJson(filename: string, data: unknown) {
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
-/** Di native, unduhan file tidak selalu tersedia: salin ke clipboard sebagai cadangan. */
-export async function exportBackup(data: unknown): Promise<'file' | 'clipboard'> {
+/**
+ * Di native: tulis file ke folder cache aplikasi lalu buka lembar "Bagikan" agar kamu sendiri
+ * yang memilih tujuannya (mis. Files / flashdisk). Sengaja TIDAK memakai clipboard, karena
+ * clipboard bisa tersinkron ke cloud oleh aplikasi keyboard.
+ */
+export async function exportBackup(data: unknown): Promise<'file' | 'share'> {
   const name = `deutsch-backup-${new Date().toISOString().slice(0, 10)}.json`;
   if (Capacitor.isNativePlatform()) {
-    await navigator.clipboard.writeText(JSON.stringify(data));
-    return 'clipboard';
+    const { Filesystem, Directory, Encoding } = await import('@capacitor/filesystem');
+    const { Share } = await import('@capacitor/share');
+    const res = await Filesystem.writeFile({ path: name, data: JSON.stringify(data), directory: Directory.Cache, encoding: Encoding.UTF8 });
+    await Share.share({ title: 'Cadangan Deutsch lernen', files: [res.uri] });
+    return 'share';
   }
   downloadJson(name, data);
   return 'file';

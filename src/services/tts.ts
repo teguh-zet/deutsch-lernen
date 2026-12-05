@@ -28,15 +28,15 @@ const clean = (t: string) =>
     .trim();
 
 let germanVoice: SpeechSynthesisVoice | null | undefined;
+/**
+ * Privasi: hanya memakai suara yang berjalan DI PERANGKAT (localService = true).
+ * Suara "online" (mis. "Google Deutsch" di Chrome desktop) mengirim teks ke server, jadi tidak dipakai.
+ */
 function pickVoice(): SpeechSynthesisVoice | null {
   if (germanVoice !== undefined && germanVoice !== null) return germanVoice;
   const voices = typeof speechSynthesis !== 'undefined' ? speechSynthesis.getVoices() : [];
-  const de = voices.filter((v) => v.lang?.toLowerCase().startsWith('de'));
-  germanVoice =
-    de.find((v) => /de-DE/i.test(v.lang) && /google|neural|natural|premium|enhanced/i.test(v.name)) ??
-    de.find((v) => /de-DE/i.test(v.lang)) ??
-    de[0] ??
-    null;
+  const de = voices.filter((v) => v.lang?.toLowerCase().startsWith('de') && v.localService);
+  germanVoice = de.find((v) => /de-DE/i.test(v.lang)) ?? de[0] ?? null;
   return germanVoice;
 }
 if (typeof speechSynthesis !== 'undefined') {
@@ -64,6 +64,11 @@ export async function speak(text: string | string[], rate = 0.95): Promise<void>
       return;
     }
     const voice = pickVoice();
+    // tanpa suara lokal: jangan bicara sama sekali (browser bisa memakai suara online sebagai default)
+    if (!voice) {
+      setSpeaking(false);
+      return;
+    }
     lines.forEach((line, i) => {
       const u = new SpeechSynthesisUtterance(line);
       u.lang = 'de-DE';

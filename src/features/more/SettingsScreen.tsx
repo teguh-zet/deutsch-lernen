@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { Download, Upload, Volume2 } from 'lucide-react';
+import { Download, ShieldCheck, Upload, Volume2 } from 'lucide-react';
 import { Button, Card, ScreenHeader, Segmented } from '../../components/ui';
 import { useSpeak } from '../../components/Speak';
 import { exportBackup, readJsonFile } from '../../services/backup';
@@ -44,7 +44,7 @@ export function SettingsScreen() {
         <h3 className="mb-3 font-display font-extrabold">Suara (de-DE)</h3>
         {voiceOk === false && (
           <div className="mb-3 rounded-xl bg-soft p-3 text-sm">
-            Suara bahasa Jerman belum terpasang di perangkat. {isNative() ? 'Pasang "Deutsch" di pengaturan Text-to-Speech.' : 'Pasang suara Jerman di pengaturan sistem atau pakai Chrome.'}
+            Suara bahasa Jerman belum terpasang di perangkat. {isNative() ? 'Pasang "Deutsch" di pengaturan Text-to-Speech.' : 'Pasang suara Jerman offline di pengaturan sistem (suara online tidak dipakai demi privasi).'}
             {isNative() && (
               <Button size="sm" className="mt-2" onClick={() => openInstallVoice()}>
                 Pasang suara
@@ -77,6 +77,23 @@ export function SettingsScreen() {
             { value: 'dark', label: 'Gelap' },
           ]}
         />
+      </Card>
+
+      <Card accent={settings.aiKey ? 'red' : undefined}>
+        <h3 className="mb-1 flex items-center gap-2 font-display font-extrabold">
+          <ShieldCheck size={20} className={settings.aiKey ? 'text-bad' : 'text-ok'} /> Privasi
+        </h3>
+        {settings.aiKey ? (
+          <p className="text-sm">
+            <b>Claude aktif.</b> Hanya teks yang kamu kirim lewat tombol Ngobrol, Koreksi, atau Contoh kalimat yang dikirim ke Anthropic. Hapus API
+            key di bawah untuk kembali ke mode 100% offline.
+          </p>
+        ) : (
+          <p className="text-sm">
+            <b>Mode offline penuh.</b> Progres, kartu, jurnal, dan pengaturan hanya tersimpan di perangkat ini. Aplikasi tidak memakai analitik,
+            pelacak, iklan, maupun cadangan cloud otomatis, dan suara hanya memakai mesin TTS di perangkat.
+          </p>
+        )}
       </Card>
 
       <Card>
@@ -136,7 +153,7 @@ export function SettingsScreen() {
           <Button
             onClick={async () => {
               const how = await exportBackup(exportData());
-              flash(how === 'file' ? 'File cadangan diunduh.' : 'Data cadangan disalin ke clipboard — tempel ke catatan/email.');
+              flash(how === 'file' ? 'File cadangan diunduh.' : 'Pilih tempat menyimpan file cadangan.');
             }}
           >
             <Download size={16} /> Ekspor

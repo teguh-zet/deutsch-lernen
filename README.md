@@ -166,8 +166,21 @@ npx @capacitor/assets generate --iconBackgroundColor '#121212' --splashBackgroun
 
 ---
 
-## 5. Catatan privasi & data
+## 5. Privasi & data
 
-- Semua progres hanya ada di perangkat (IndexedDB). Aplikasi meminta penyimpanan *persistent* agar tidak dihapus otomatis.
-- Buat **cadangan** (Pengaturan → Ekspor) sebelum ganti HP / hapus aplikasi. PWA dan APK menyimpan data terpisah.
-- API key Claude disimpan lokal, **tidak** ikut diekspor, dan hanya dikirim ke API Anthropic. Jangan bagikan perangkat/build yang sudah berisi key-mu.
+Prinsip: **semua isian aplikasi (progres, kartu, jurnal, bank kesalahan, pengaturan) hanya ada di perangkat.**
+
+| Lapisan | Perlindungan |
+|---|---|
+| Penyimpanan | IndexedDB lokal; diminta *persistent* agar tidak dihapus otomatis |
+| Jaringan | Tidak ada analitik, pelacak, iklan, CDN, atau font online. **Content-Security-Policy** hanya mengizinkan koneksi ke aplikasi sendiri dan `api.anthropic.com` (opsional) — request ke host lain diblokir browser/WebView |
+| Claude (opsional) | Mati bila API key kosong. Bila aktif, hanya teks yang kamu kirim lewat tombol Ngobrol / Koreksi / Contoh yang dikirim ke Anthropic. Key tidak ikut diekspor |
+| Suara (TTS) | Hanya mesin suara **di perangkat**; suara online (yang mengirim teks ke server) tidak dipakai |
+| Android | `allowBackup=false` + aturan ekstraksi data: data **tidak** ikut cadangan Google Drive maupun transfer antarperangkat. WebView debugging dimatikan |
+| Ekspor cadangan | File JSON lewat lembar Bagikan (kamu memilih tujuannya), bukan clipboard |
+| Tautan keluar | Dibuka di browser dengan `noreferrer` |
+
+Catatan:
+- Pasang paket suara **Deutsch offline** di Google TTS (Android) agar suara tidak memakai layanan online.
+- iPhone: data WebView bisa ikut cadangan iCloud perangkat jika iCloud Backup aktif.
+- Repo GitHub dan Release APK yang **publik** bisa dilihat siapa saja (berisi kode & materi, **bukan** data belajarmu). Jadikan repo **private** bila tidak ingin materi/nama terlihat.

@@ -3,6 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <!-- Privasi: aplikasi hanya boleh menghubungi dirinya sendiri, kecuali API Claude (opsional, bila API key diisi). -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' blob:; connect-src 'self' https://api.anthropic.com; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'"
+    />
+    <meta name="referrer" content="no-referrer" />
     <meta name="theme-color" content="#121212" />
     <meta name="description" content="Aplikasi pribadi belajar bahasa Jerman: kartu pintar, der/die/das, grammar, frasa, dan jurnal." />
     <meta name="apple-mobile-web-app-capable" content="yes" />

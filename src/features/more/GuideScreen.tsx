@@ -13,7 +13,7 @@ export function GuideScreen() {
               <h2 className="font-display text-lg font-extrabold">{g.title}</h2>
               <span className="text-2xl font-semibold text-red group-open:rotate-45 transition">+</span>
             </summary>
-            <div className="prose-mat pb-4" dangerouslySetInnerHTML={{ __html: g.html.replace(/<a /g, '<a target="_blank" rel="noopener" ') }} />
+            <div className="prose-mat pb-4" dangerouslySetInnerHTML={{ __html: g.html.replace(/<a /g, '<a target="_blank" rel="noopener noreferrer" ') }} />
           </details>
         ))}
       </Card>
