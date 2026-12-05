@@ -115,7 +115,32 @@ npx cap open android        # buka di Android Studio
 - **Rilis (AAB/APK bertanda tangan):** *Build → Generate Signed App Bundle / APK*, buat keystore sendiri dan simpan baik-baik.
 - **Suara Jerman:** pastikan *Pengaturan → Bahasa → Output text-to-speech* memakai Google TTS dengan data **Deutsch** terpasang (tombol "Pasang suara" ada di Pengaturan aplikasi).
 
-Pintasan: `npm run android` = build + sync + buka Android Studio.
+Pintasan di laptop:
+
+| Perintah | Fungsi |
+|---|---|
+| `npm run android` | build + sync + buka Android Studio |
+| `npm run android:run` | build + sync + **langsung pasang & jalankan di HP** yang tersambung USB (tanpa membuka Android Studio) |
+| `npm run android:apk` | build file APK debug di `android/app/build/outputs/apk/debug/` |
+
+### Opsi B2 — APK otomatis dari GitHub (tanpa Android Studio)
+
+Workflow `.github/workflows/android-apk.yml` membangun APK di GitHub Actions **setiap push ke `main`** (atau manual: tab **Actions → Build APK Android → Run workflow**). Hasilnya diterbitkan ke Release `apk-terbaru`, jadi dari HP cukup buka:
+
+```
+https://github.com/teguh-zet/deutsch-lernen/releases/download/apk-terbaru/deutsch-lernen.apk
+```
+
+Unduh → buka file → izinkan *Instal aplikasi tak dikenal* → Instal.
+
+**Kunci tanda tangan (lakukan sekali, sebelum memasang APK pertama):** tambahkan dua secret di GitHub → *Settings → Secrets and variables → Actions → New repository secret*:
+
+| Nama secret | Isi |
+|---|---|
+| `ANDROID_KEYSTORE_BASE64` | isi file keystore dalam base64 (`base64 -w0 deutsch-lernen-release.keystore`) |
+| `ANDROID_KEYSTORE_PASSWORD` | kata sandi keystore |
+
+Alias kunci default `deutsch` (ubah lewat secret `ANDROID_KEY_ALIAS` bila berbeda). Dengan kunci tetap, setiap APK baru bisa dipasang **menimpa** versi lama tanpa kehilangan data. Tanpa secret, workflow tetap jalan tetapi memakai kunci debug acak — update berikutnya harus uninstall dulu (data belajar ikut terhapus; ekspor cadangan dulu). Simpan file keystore & kata sandinya di tempat aman dan **jangan commit ke repo**.
 
 ### Opsi C — iPhone (Capacitor)
 
