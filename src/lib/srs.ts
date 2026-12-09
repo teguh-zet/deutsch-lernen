@@ -105,7 +105,7 @@ export function schedule(card: CardState, grade: Grade, now = Date.now()): CardS
 /** Label perkiraan jeda untuk ditampilkan di bawah tombol. */
 export function previewLabel(card: CardState, grade: Grade, now = Date.now()): string {
   const next = schedule(card, grade, now);
-  if (next.phase === 'review') return next.interval >= 30 ? `${Math.round(next.interval / 30)} bln` : `${next.interval} hr`;
+  if (next.phase === 'review') return next.interval >= 30 ? `${Math.round(next.interval / 30)} bln` : `${next.interval} hari`;
   const ms = next.due - now;
   if (ms < 60 * MINUTE) return `${Math.max(1, Math.round(ms / MINUTE))} mnt`;
   return `${Math.round(ms / (60 * MINUTE))} jam`;

@@ -22,6 +22,8 @@ export interface Settings {
   aiKey: string;
   aiModel: string;
   autoSpeakChat: boolean;
+  /** Mode kartu pintar: balik kartu (nilai sendiri) atau permainan pilihan ganda */
+  cardMode: 'flip' | 'choice';
 }
 
 export type MistakeKind = 'kata' | 'gender' | 'plural' | 'grammar' | 'konjugasi';
@@ -101,6 +103,7 @@ export const DEFAULT_SETTINGS: Settings = {
   aiKey: '',
   aiModel: DEFAULT_AI_MODEL,
   autoSpeakChat: false,
+  cardMode: 'flip',
 };
 
 const initial = (): PersistedState => ({

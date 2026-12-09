@@ -40,7 +40,7 @@ describe('srs', () => {
 
   it('label pratinjau', () => {
     expect(previewLabel(newCard(NOW), 1, NOW)).toBe('1 mnt');
-    expect(previewLabel(newCard(NOW), 4, NOW)).toBe('4 hr');
+    expect(previewLabel(newCard(NOW), 4, NOW)).toBe('4 hari');
   });
 
   it('antrean: learning & review jatuh tempo lebih dulu, kartu baru dibatasi', () => {

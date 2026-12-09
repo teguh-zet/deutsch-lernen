@@ -1,13 +1,38 @@
 import { useEffect, useMemo, useState } from 'react';
-import { ArrowLeftRight, PartyPopper, Sparkles } from 'lucide-react';
-import { DECKS, DECK_LABEL, germanOf, lookup, type VocabItem } from '../../data';
+import { ArrowLeftRight, Flame, PartyPopper, Sparkles } from 'lucide-react';
+import { DECKS, DECK_LABEL, NOUNS, PHRASES, VERBS, germanOf, lookup, type VocabItem } from '../../data';
+import { shuffle } from '../../lib/text';
 import { ArticleWord, Button, Card, ProgressBar, ScreenHeader, Segmented, cx } from '../../components/ui';
 import { SpeakButton, useSpeak } from '../../components/Speak';
+import { Highlight, formNoteText } from '../../components/Highlight';
 import { buildQueue, GRADE_LABELS, newCard, previewLabel, type Grade } from '../../lib/srs';
 import { todayLog, useStore } from '../../store/useStore';
 import { AiExamples } from '../more/AiExamples';
 
 type Deck = keyof typeof DECKS;
+type Mode = 'flip' | 'choice';
+
+const POOL: Record<VocabItem['type'], VocabItem[]> = {
+  noun: NOUNS.map((item) => ({ type: 'noun' as const, item })),
+  verb: VERBS.map((item) => ({ type: 'verb' as const, item })),
+  phrase: PHRASES.map((item) => ({ type: 'phrase' as const, item })),
+};
+
+/** 4 pilihan: 1 benar + 3 pengecoh dari jenis kata yang sama (arti atau teks Jerman, sesuai arah). */
+function makeOptions(v: VocabItem, reverse: boolean): string[] {
+  const label = (x: VocabItem) => (reverse ? germanOf(x) : x.item.meaning);
+  const right = label(v);
+  const seen = new Set([right, v.item.meaning]);
+  const wrong: string[] = [];
+  for (const x of shuffle(POOL[v.type])) {
+    const l = label(x);
+    if (seen.has(l) || seen.has(x.item.meaning)) continue;
+    seen.add(l);
+    wrong.push(l);
+    if (wrong.length === 3) break;
+  }
+  return shuffle([right, ...wrong]);
+}
 
 const GRADE_STYLE: Record<Grade, string> = {
   1: 'border-bad text-bad',
@@ -26,7 +51,14 @@ export function SrsSession({ deck: initialDeck = 'all' }: { deck?: Deck }) {
   const newToday = useStore((s) => todayLog(s).newCards);
   const gradeCard = useStore((s) => s.gradeCard);
   const recordMistake = useStore((s) => s.recordMistake);
+  const mode: Mode = useStore((s) => s.settings.cardMode) ?? 'flip';
+  const updateSettings = useStore((s) => s.updateSettings);
   const say = useSpeak();
+  // status permainan pilihan ganda
+  const [picked, setPicked] = useState<string | null>(null);
+  const [combo, setCombo] = useState(0);
+  const [bestCombo, setBestCombo] = useState(0);
+  const [score, setScore] = useState({ ok: 0, n: 0 });
 
   // Antrean dibangun sekali per dek/sesi; kartu "Lagi" disisipkan kembali di belakang.
   const build = (d: Deck) => {
@@ -41,12 +73,35 @@ export function SrsSession({ deck: initialDeck = 'all' }: { deck?: Deck }) {
     setQueue(build(d));
     setDone(0);
     setFlipped(false);
+    setPicked(null);
   };
 
   const id = queue[0];
   const v = id ? lookup(id) : undefined;
   const state = id ? (cards[id] ?? newCard()) : undefined;
   const total = done + queue.length;
+  const [round, setRound] = useState(0);
+  const options = useMemo(() => (v ? makeOptions(v, reverse) : []), [id, reverse, round]); // eslint-disable-line react-hooks/exhaustive-deps
+  const rightLabel = v ? (reverse ? germanOf(v) : v.item.meaning) : '';
+
+  const pick = (o: string) => {
+    if (picked || !v) return;
+    setPicked(o);
+    const ok = o === rightLabel;
+    setScore((x) => ({ ok: x.ok + (ok ? 1 : 0), n: x.n + 1 }));
+    setCombo((c) => {
+      const n = ok ? c + 1 : 0;
+      setBestCombo((b) => Math.max(b, n));
+      return n;
+    });
+    if (autoSpeak) say(germanOf(v));
+  };
+  const nextChoice = () => {
+    if (!picked) return;
+    grade(picked === rightLabel ? 3 : 1);
+    setPicked(null);
+    setRound((r) => r + 1);
+  };
 
   useEffect(() => {
     if (v && autoSpeak && !reverse) say(germanOf(v));
@@ -89,6 +144,14 @@ export function SrsSession({ deck: initialDeck = 'all' }: { deck?: Deck }) {
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if ((e.target as HTMLElement)?.tagName === 'INPUT') return;
+      if (mode === 'choice') {
+        if (!picked && ['1', '2', '3', '4'].includes(e.key)) pick(options[Number(e.key) - 1]);
+        else if (picked && (e.key === 'Enter' || e.key === ' ')) {
+          e.preventDefault();
+          nextChoice();
+        }
+        return;
+      }
       if (e.key === ' ' || e.key === 'Enter') {
         e.preventDefault();
         if (!flipped) flip();
@@ -110,6 +173,7 @@ export function SrsSession({ deck: initialDeck = 'all' }: { deck?: Deck }) {
             onClick={() => {
               setReverse((r) => !r);
               setFlipped(false);
+              setPicked(null);
             }}
             aria-label="Balik arah kartu"
             className="grid h-11 w-11 place-items-center rounded-xl border border-line bg-surface"
@@ -118,7 +182,20 @@ export function SrsSession({ deck: initialDeck = 'all' }: { deck?: Deck }) {
           </button>
         }
       />
-      <Segmented value={deck} options={deckOptions} onChange={changeDeck} className="mb-3" />
+      <Segmented value={deck} options={deckOptions} onChange={changeDeck} className="mb-2" />
+      <Segmented<Mode>
+        value={mode}
+        onChange={(m) => {
+          updateSettings({ cardMode: m });
+          setFlipped(false);
+          setPicked(null);
+        }}
+        options={[
+          { value: 'flip', label: 'Balik kartu' },
+          { value: 'choice', label: '🎯 Pilihan ganda' },
+        ]}
+        className="mb-3"
+      />
 
       {!v ? (
         <Card className="text-center">
@@ -135,39 +212,115 @@ export function SrsSession({ deck: initialDeck = 'all' }: { deck?: Deck }) {
             <span>
               {state!.phase === 'new' ? 'Kartu baru' : state!.phase === 'review' ? 'Ulasan' : 'Sedang dipelajari'}
             </span>
-            <span>{queue.length} tersisa</span>
+            {mode === 'choice' && score.n > 0 ? (
+              <span className="flex items-center gap-2">
+                {combo >= 2 && (
+                  <span className="animate-pop flex items-center gap-0.5 font-bold text-red">
+                    <Flame size={15} /> Kombo {combo}
+                  </span>
+                )}
+                <span>
+                  {score.ok}/{score.n} benar
+                </span>
+              </span>
+            ) : (
+              <span>{queue.length} tersisa</span>
+            )}
           </div>
           <ProgressBar value={total ? done / total : 0} className="mb-3" />
-          <FlashCard v={v} flipped={flipped} reverse={reverse} onFlip={flip} />
-
-          {!flipped ? (
-            <Button variant="primary" size="lg" block onClick={flip}>
-              Tampilkan jawaban
-            </Button>
-          ) : (
-            <div className="grid grid-cols-4 gap-2">
-              {([1, 2, 3, 4] as Grade[]).map((g) => (
-                <button
-                  key={g}
-                  onClick={() => grade(g)}
-                  className={cx('grid min-h-16 place-content-center rounded-xl border-2 bg-surface px-1 text-center', GRADE_STYLE[g])}
+          {mode === 'choice' ? (
+            <>
+              <FlashCard v={v} flipped={!!picked} reverse={reverse} onFlip={() => {}} hideHint compact />
+              <div className="grid gap-2">
+                {options.map((o, i) => {
+                  const st = !picked ? '' : o === rightLabel ? 'ok' : o === picked ? 'no' : 'dim';
+                  return (
+                    <button
+                      key={o}
+                      onClick={() => pick(o)}
+                      className={cx(
+                        'flex min-h-13 items-center gap-3 rounded-xl border-2 bg-surface px-3 text-left text-[16px] font-semibold transition active:scale-[0.99]',
+                        st === '' && 'border-line',
+                        st === 'ok' && 'border-ok bg-ok/15',
+                        st === 'no' && 'animate-shake border-bad bg-bad/15',
+                        st === 'dim' && 'border-line opacity-40',
+                      )}
+                    >
+                      <span className="grid h-7 w-7 flex-none place-items-center rounded-lg bg-surface-2 text-xs text-mute">{i + 1}</span>
+                      <span className="min-w-0 flex-1">{o}</span>
+                    </button>
+                  );
+                })}
+              </div>
+              {picked && (
+                <div
+                  className="animate-pop sticky z-10 -mx-4 mt-3 border-t border-line bg-bg/95 px-4 pb-2 pt-2 backdrop-blur"
+                  style={{ bottom: 'calc(76px + env(safe-area-inset-bottom))' }}
                 >
-                  <span className="text-[15px] font-bold">{GRADE_LABELS[g]}</span>
-                  <span className="text-xs text-mute">{previewLabel(state!, g)}</span>
-                </button>
-              ))}
-            </div>
+                  <p className={cx('mb-2 text-center font-bold', picked === rightLabel ? 'text-ok' : 'text-bad')}>
+                    {picked === rightLabel
+                      ? combo >= 3
+                        ? `Benar! 🔥 ${combo} beruntun`
+                        : 'Benar!'
+                      : 'Belum tepat — kartu ini akan muncul lagi sebentar lagi'}
+                  </p>
+                  <Button variant="primary" size="lg" block onClick={nextChoice}>
+                    Lanjut
+                  </Button>
+                </div>
+              )}
+              <p className="mt-3 text-center text-xs text-mute">
+                Benar = dijadwalkan ulang seperti "Bagus" · Salah = "Lagi" + masuk Bank Kesalahan
+                {bestCombo >= 3 ? ` · kombo terbaik ${bestCombo}` : ''}
+              </p>
+            </>
+          ) : (
+            <>
+              <FlashCard v={v} flipped={flipped} reverse={reverse} onFlip={flip} />
+              {!flipped ? (
+                <Button variant="primary" size="lg" block onClick={flip}>
+                  Tampilkan jawaban
+                </Button>
+              ) : (
+                <div className="grid grid-cols-4 gap-2">
+                  {([1, 2, 3, 4] as Grade[]).map((g) => (
+                    <button
+                      key={g}
+                      onClick={() => grade(g)}
+                      className={cx('grid min-h-16 place-content-center rounded-xl border-2 bg-surface px-1 text-center', GRADE_STYLE[g])}
+                    >
+                      <span className="text-[15px] font-bold">{GRADE_LABELS[g]}</span>
+                      <span className="text-xs text-mute">{previewLabel(state!, g)}</span>
+                    </button>
+                  ))}
+                </div>
+              )}
+              <p className="mt-3 text-center text-xs text-mute">
+                Lagi = lupa · Sulit = ingat dengan susah · Bagus = ingat · Mudah = langsung ingat
+              </p>
+            </>
           )}
-          <p className="mt-3 text-center text-xs text-mute">
-            Lagi = lupa · Sulit = ingat dengan susah · Bagus = ingat · Mudah = langsung ingat
-          </p>
         </>
       )}
     </div>
   );
 }
 
-function FlashCard({ v, flipped, reverse, onFlip }: { v: VocabItem; flipped: boolean; reverse: boolean; onFlip: () => void }) {
+function FlashCard({
+  v,
+  flipped,
+  reverse,
+  onFlip,
+  hideHint,
+  compact,
+}: {
+  v: VocabItem;
+  flipped: boolean;
+  reverse: boolean;
+  onFlip: () => void;
+  hideHint?: boolean;
+  compact?: boolean;
+}) {
   const de = germanOf(v);
   const front = reverse ? (
     <p className="text-2xl font-semibold">{v.item.meaning}</p>
@@ -183,7 +336,9 @@ function FlashCard({ v, flipped, reverse, onFlip }: { v: VocabItem; flipped: boo
       tabIndex={0}
       onClick={onFlip}
       className={cx(
-        'relative mb-3 flex min-h-64 flex-col items-center justify-center rounded-2xl border bg-surface px-5 pb-5 pt-12 text-center shadow-[0_10px_24px_-18px_rgba(0,0,0,.6)]',
+        'relative mb-3 flex flex-col items-center justify-center rounded-2xl border bg-surface px-5 pb-5 pt-12 text-center',
+        compact ? 'min-h-44' : 'min-h-64',
+        ' shadow-[0_10px_24px_-18px_rgba(0,0,0,.6)]',
         v.type === 'noun' && !reverse ? `border-l-[6px] ${v.item.article === 'der' ? 'border-l-der' : v.item.article === 'die' ? 'border-l-die' : 'border-l-das'} border-line` : 'border-line',
       )}
     >
@@ -209,7 +364,8 @@ function FlashCard({ v, flipped, reverse, onFlip }: { v: VocabItem; flipped: boo
           <CardDetails v={v} />
         </div>
       )}
-      {!flipped && <p className="mt-4 text-sm text-mute">Ketuk untuk melihat jawaban</p>}
+      {!flipped && !hideHint && <p className="mt-4 text-sm text-mute">Ketuk untuk melihat jawaban</p>}
+      {!flipped && hideHint && <p className="mt-4 text-sm text-mute">{reverse ? 'Pilih bahasa Jermannya' : 'Pilih artinya'}</p>}
     </div>
   );
 }
@@ -233,10 +389,16 @@ export function CardDetails({ v }: { v: VocabItem }) {
       {ex && (
         <div className="rounded-xl bg-soft p-3">
           <p className="flex items-center gap-1 font-semibold">
-            <span className="flex-1">{ex.de}</span>
+            <span className="flex-1">{v.type === 'verb' ? <Highlight text={ex.de} words={v.item.form.words} /> : ex.de}</span>
             <SpeakButton text={ex.de} withSlow size="sm" />
           </p>
           <p className="text-sm text-mute">{ex.id}</p>
+          {v.type === 'verb' && (
+            <p className="mt-2 border-t border-line/70 pt-2 text-sm">
+              <b className="text-der">{v.item.form.words.join(' … ')}</b> = {v.item.word}
+              <span className="text-mute"> · {formNoteText(v.item.form.note)}</span>
+            </p>
+          )}
         </div>
       )}
       <AiExamples word={germanOf(v)} meaning={v.item.meaning} label={<><Sparkles size={16} /> Contoh lain dari Claude</>} />

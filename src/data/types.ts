@@ -25,6 +25,8 @@ export interface Verb {
   /** Bentuk Perfekt orang ke-3: "hat gemacht" / "ist gegangen" */
   perfekt: string;
   example: Example;
+  /** Bentuk kata kerja yang muncul di contoh (mis. ["bin"] atau ["stehe", "auf"]) + keterangannya (mis. "ich") */
+  form: { words: string[]; note: string };
 }
 
 export interface Phrase {
